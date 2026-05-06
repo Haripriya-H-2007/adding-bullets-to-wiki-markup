@@ -1,0 +1,4 @@
+items = ["First item", "Second item", "Third item"]
+
+for item in items:
+    print(f"* {item}")
